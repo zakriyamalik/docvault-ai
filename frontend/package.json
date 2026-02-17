@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "vite --host --port 5173",
-    "build": "vite build",
+    "dev": "node init && vite --host --port 5173",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "vitest",
     "test:ui": "vitest --ui",
